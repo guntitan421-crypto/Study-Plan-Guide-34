@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDY PLAN GUIDE</title>
+    <link rel="stylesheet" href="style.css">        
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@100..700&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="spaceCanvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="img/ตราโรงเรียน2.png" >
+                <img src="img/โลโก้ (1).png">
+                <div class="nav-logo-text">
+                    <h2>Study Plan Guide</h2>
+                    <p>แนวทางการวางแผนการศึกษา</p>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tcas.html">TCAS System</a></li>
+                <li><a href="contact.html">Contact Teachers</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="content">
+        <div class="header">
+            <h1>🚀 STUDY PLAN GUIDE</h1>
+            <h3>แนวทางการวางแผนการศึกษา</h3>
+            <p>"วางแผนเส้นทางการศึกษาสู่อนาคต เริ่มต้นค้นหาเส้นทางการศึกษาของคุณ"</p>
+           <div class="mm-container">
+                <a href="test.html" class="link-button btn-alien">
+            <div class="cartoon">
+                <svg viewBox="0 0 100 100">
+                    <!-- ศีรษะเอเลี่ยน -->
+                    <ellipse cx="50" cy="45" rx="25" ry="30" fill="#78ffd6"/>
+                    <!-- ตาใหญ่ -->
+                    <ellipse cx="40" cy="45" rx="8" ry="12" fill="#333"/>
+                    <ellipse cx="60" cy="45" rx="8" ry="12" fill="#333"/>
+                    <circle cx="40" cy="43" r="3" fill="#FFF"/>
+                    <circle cx="60" cy="43" r="3" fill="#FFF"/>
+                    <!-- ปาก -->
+                    <path d="M 43 58 Q 50 55 57 58" stroke="#333" stroke-width="2" fill="none"/>
+                    <!-- เสาอากาศ -->
+                    <line x1="50" y1="15" x2="50" y2="20" stroke="#a8ff78" stroke-width="2"/>
+                    <circle cx="50" cy="12" r="3" fill="#FFD700"/>
+                    <!-- ตัว -->
+                    <ellipse cx="50" cy="75" rx="18" ry="15" fill="#a8ff78"/>
+                </svg>
+            </div>
+            <h4>มาตามหาแผนการเรียนที่ใช่กันเลย!!!!</h4>
+            </a>
+           </div>
+        </div>     
+    </div>
+
+    <h1 class="title">แผนการเรียน</h1>
+    
+    <div class="carousel-container">
+        <div class="dots" id="dots"></div>
+        <div class="nav-button prev-btn" onclick="prevSlide()">◀</div>
+        <div class="nav-button next-btn" onclick="nextSlide()">▶</div>
+        
+        <div class="carousel" id="carousel">
+            <div class="slide">
+                <div class="slide-header">
+                    <span class="slide-icon">🔬</span>
+                    <h2 class="slide-title">วิทยาศาสตร์สุขภาพ</h2>
+                </div>
+                <div class="slide-content">
+                    <p>มุ่งเน้นการศึกษาในรายวิชาวิทยาศาสตร์ที่เกี่ยวข้องกับร่างกายมนุษย์และสุขภาพ ผู้เรียนจะได้เรียนรู้พื้นฐานทางชีววิทยา เคมี และวิทยาศาสตร์สุขภาพ เพื่อเสริมสร้างความเข้าใจด้านกระบวนการทำงานของร่างกายและการดูแลสุขภาพ</p>
+                </div>
+                <div class="slide-footer">
+                    <a href="plan1.html"><button class="learn-more-btn">เรียนรู้เพิ่มเติม</button></a>
+                </div>
+            </div>
+            
+            <div class="slide">
+                <div class="slide-header">
+                    <span class="slide-icon">🛠️</span>
+                    <h2 class="slide-title">วิศวกรรม</h2>
+                </div>
+                <div class="slide-content">
+                    <p>มุ่งเน้นการศึกษาในรายวิชาคณิตศาสตร์และวิทยาศาสตร์ประยุกต์ ผู้เรียนจะได้รับการฝึกทักษะด้านการคิดวิเคราะห์ การแก้ปัญหา และการออกแบบเชิงวิศวกรรม เพื่อพัฒนาความสามารถในการประยุกต์ใช้ความรู้ทางเทคโนโลยีและนวัตกรรม</p>
+                </div>
+                <div class="slide-footer">
+                    <a href="plan2.html"><button class="learn-more-btn">เรียนรู้เพิ่มเติม</button></a>
+                </div>
+            </div>
+            
+            <div class="slide">
+                <div class="slide-header">
+                    <span class="slide-icon">💻</span>
+                    <h2 class="slide-title">เทคโนโลยีดิจิทัล</h2>
+                </div>
+                <div class="slide-content">
+                    <p>มุ่งเน้นการศึกษาในรายวิชาคณิตศาสตร์พื้นฐานและเพิ่มเติม เป็นแผนการเรียนเทียบเท่าศิลป์–คำนวณ โดยจะเน้นด้านเทคโนโลยีสารสนเทศและอุตสาหกรรมดิจิทัล เพื่อฝึกทักษะการคำนวณ การคิดอย่างเป็นระบบ การเขียนโปรแกรม การสร้างเว็บไซต์ และงานกราฟิก–มัลติมีเดีย</p>
+                </div>
+                <div class="slide-footer">
+                    <a href="plan3.html"><button class="learn-more-btn">เรียนรู้เพิ่มเติม</button></a>
+                </div>
+            </div>
+            
+            <div class="slide">
+                <div class="slide-header">
+                    <span class="slide-icon">🎨</span>
+                    <h2 class="slide-title">ศิลปกรรม</h2>
+                </div>
+                <div class="slide-content">
+                    <p>มุ่งเน้นการศึกษาในรายวิชาทางด้านศิลปะและความคิดสร้างสรรค์ ผู้เรียนจะได้ฝึกทักษะการออกแบบ การแสดงออกทางศิลปะ และการสร้างสรรค์ผลงานในรูปแบบต่าง ๆ เพื่อพัฒนาความสามารถเชิงศิลป์</p>
+                </div>
+                <div class="slide-footer">
+                    <a href="plan4.html"><button class="learn-more-btn">เรียนรู้เพิ่มเติม</button></a>
+                </div>
+            </div>
+            
+            <div class="slide">
+                <div class="slide-header">
+                    <span class="slide-icon">🀄</span>
+                    <h2 class="slide-title">ภาษาจีนและการท่องเที่ยว</h2>
+                </div>
+                <div class="slide-content">
+                    <p>มุ่งเน้นการศึกษาในรายวิชาภาษาจีนควบคู่กับความรู้ด้านการท่องเที่ยว ผู้เรียนจะได้พัฒนาทักษะการสื่อสาร การฟัง พูด อ่าน เขียน รวมถึงความเข้าใจด้านวัฒนธรรมและการบริการในอุตสาหกรรมการท่องเที่ยว</p>
+                </div>
+                <div class="slide-footer">
+                    <a href="plan5.html"><button class="learn-more-btn">เรียนรู้เพิ่มเติม</button></a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-header">
+                    <span class="slide-icon">⚖️</span>
+                    <h2 class="slide-title">รัฐศาสตร์และนิติศาสตร์</h2>
+                </div>
+                <div class="slide-content">
+                    <p>มุ่งเน้นการศึกษาในรายวิชาด้านสังคม การเมือง และกฎหมาย ผู้เรียนจะได้เรียนรู้เกี่ยวกับสิทธิ หน้าที่ กฎหมายพื้นฐาน และโครงสร้างทางการเมืองและการปกครองของประเทศ</p>
+                </div>
+                <div class="slide-footer">
+                    <a href="plan6.html"><button class="learn-more-btn">เรียนรู้เพิ่มเติม</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section>
+            <div class="hero-section">
+                <div class="hero-section-1">
+                    <h1>Study Plan Guide คืออะไร? </h1>
+                    <p>Study Plan Guide เป็นเว็บไซต์แนะแนวแผนการเรียนสำหรับนักเรียนระดับมัธยมศึกษาตอนต้น โดยมุ่งเน้นกลุ่มนักเรียนของโรงเรียนทุ่งศุขลาพิทยา “กรุงไทยอนุเคราะห์” เพื่อช่วยให้นักเรียนสามารถศึกษาข้อมูลเกี่ยวกับแผนการเรียนในระดับมัธยมศึกษาตอนปลาย ทำความเข้าใจลักษณะและความเหมาะสมของแต่ละแผนการเรียน รวมถึงแนวทางการศึกษาต่อในอนาคต ที่จะช่วยให้นักเรียนสามารถวางแผนการศึกษาและตัดสินใจเลือกแผนการเรียนได้อย่างเหมาะสมกับความสนใจและความถนัดของตนเอง</p>
+                </div>
+                <img src="img/ffffffhhhhhhhhhh.png" alt="">
+            </div>
+    </section>
+    <div class="cards-container">
+            <div class="card">
+                <span class="card-icon">📈</span>
+                <h3>ข้อมูลภาพรวมและแนวโน้มการศึกษา</h3>
+                <p>เว็บไซต์นำเสนอข้อมูลภาพรวมในรูปแบบกราฟและสถิติ เพื่อแสดงแนวโน้มความสนใจของนักเรียนในแต่ละแผนการเรียน และความเชื่อมโยงกับกลุ่มคณะในระดับอุดมศึกษา ช่วยให้นักเรียนเข้าใจภาพรวมของข้อมูลได้ง่ายและชัดเจนมากยิ่งขึ้น</p>
+            </div>
+            
+            <div class="card">
+                <span class="card-icon">⏳</span>
+                <h3>ระบบ TCAS 4 รอบ</h3>
+                <h5>Portfolio (รอบ 1):</h5>
+                <p>เน้นแฟ้มสะสมผลงาน ความสามารถพิเศษ สมัครโดยตรงกับมหาวิทยาลัย.</p>
+                <h5>Quota (รอบ 2)</h5>
+                <p>โควตาตามพื้นที่, ความสามารถพิเศษ, หรือโครงการต่างๆ.</p>
+                <h5>Admission (รอบ 3):</h5>
+                <p>รับตรงร่วมกันทั่วประเทศ ใช้คะแนน TGAT/TPAT/A-Level/คะแนนเฉพาะ.</p>
+                <h5>Direct Admission (รอบ 4):</h5>
+                <p>รับตรงอิสระที่เหลือจากรอบก่อนๆ</p>
+            </div>
+            
+            <div class="card">
+                <span class="card-icon">📚</span>
+                <h3>การเตรียมตัวเข้าศึกษาต่อ</h3>
+                <p>การศึกษาต่อในระดับอุดมศึกษาจำเป็นต้องมีการเตรียมตัวล่วงหน้า เว็บไซต์ให้ข้อมูลเบื้องต้นเกี่ยวกับการเตรียม Portfolio การวางแผนการเรียน และการค้นหาข้อมูลสายการเรียน เพื่อช่วยให้นักเรียนมีความพร้อมมากยิ่งขึ้น</p>
+            </div>
+
+        </div>
+    </div>
+    <div class="end">
+         <h1>“ไม่รู้จะเลือกสายอะไร? ที่นี่มีคำตอบ รวมแผนการเรียน–ข้อมูลรายละเอียดให้ครบถ้วนในที่เดียว"</h1>
+    </div>
+    <div class="dots" id="dots"></div>
+    <script src="script.js"></script>
+    <footer>
+        <div class="footer-container">
+            <!-- EduPath Section -->
+            <div class="footer-section">
+                <h2>EduPath</h2>
+                <p>เว็บไซต์นี้ถูกสร้างขึ้นเพื่อเป็นสื่อแนะแนวการศึกษา สำหรับนักเรียนโรงเรียนทุ่งศุขลาพิทยา “กรุงไทยอนุเคราะห์” โดยมีวัตถุประสงค์เพื่อช่วยให้นักเรียนระดับมัธยมศึกษาตอนต้นสามารถศึกษาข้อมูลเกี่ยวกับแผนการเรียนในระดับมัธยมศึกษาตอนปลาย เข้าใจลักษณะ จุดเด่น และความเหมาะสมของแต่ละแผนการเรียน รวมถึงความเชื่อมโยงกับแนวทางการศึกษาต่อในระดับอุดมศึกษา เพื่อใช้ประกอบการตัดสินใจและวางแผนการศึกษาในอนาคตได้อย่างเหมาะสม</p>
+                <div class="cc">แบบประเมินความพึงพอใจ: <a href="https://docs.google.com/forms/d/e/1FAIpQLScoBvVU9-Ikb_FWT97vTb10UE1pDnA5pAObFnzfa9UbhbxfBw/viewform?usp=publish-editor" target="_blank">คลิกที่นี่</a></div>
+            </div>
+
+            <!-- Developed by Section -->
+            <div class="footer-section team-section">
+                <h2>Developed by Study Plan Guide Team</h2>
+                <ul>
+                    <li>น.ส.วรรณภา ทองปาน</li>
+                    <li>นายสุรเชษฐ์ เริ่มศรี</li>
+                    <li>น.ส.ดาราวดี รอบคอบ</li>
+                    <li>น.ส.วรัทยา จันทร์แฟง</li>
+                    <li>นายจีรพัฒน์ ทิพย์กาวี</li>
+                    <li>นักเรียนชั้นมัธยมศึกษาปีที่ 5/3</li>
+                    <li>โรงเรียนทุ่งศุขลาพิทยา "กรุงไทยอนุเคราะห์"</li>
+                </ul>
+                <p style="margin-top: 20px;"><strong>ครูที่ปรึกษา</strong><br>
+                นางวินิตา จำนงค์<br>
+                นางสาวบุษกร สุภาผล</p>
+            </div>
+
+            <!-- Office Section -->
+            <div class="footer-section office-info">
+                <h2>Office</h2>
+                <p>โรงเรียนทุ่งศุลาพิทยา "กรุงไทยอนุเคราะห์"</p>
+                <p><strong>217 หมู่ที่ 11</strong> ตำบลทุ่งสุขลา อำเภอศรีราชา จังหวัดชลบุรี รหัสไปรษณีย์ <strong>20230</strong></p>
+                <p><a href="https://www.thungsukla.ac.th" target="_blank">www.thungsukla.ac.th</a></p>
+                <p>โทรศัพท์ 038-350456</p>
+                <p>โทรสาร 038-350499</p>
+            </div>
+
+            <!-- Links & Contact Section -->
+            <div class="footer-section links-section">
+                <h2>Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tcas.html">TCAS System</a></li>
+                    <li><a href="contact.html">Contact Teachers</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+
+                <h2 style="margin-top: 35px;">Contact</h2>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/thungsuklaschool" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.thungsukla.ac.th/" aria-label="Website">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.youtube.com/@thungsuklapittaya/featured" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    <div class="footer-bottom">
+        <p> EduPath © 2025 - All Rights Reserved </p>
+    </div>
+    </footer>
+</body>
+</html>
